@@ -1,5 +1,3 @@
-_WORK IN PROGRESS_
-
 Editor Extensions includes various remote interfaces to listen for internal mod events, aid with compatibility, and invoke events within the mod.
 
 **HOW-TO:**
